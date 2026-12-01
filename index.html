@@ -307,6 +307,8 @@
 
     /* ===================== People cards ===================== */
     .people{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:8px}
+    .people.panelists{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .panelists .card-head{margin-bottom:0}
     .card{border:1px solid var(--line); border-radius:var(--r); background:#fff; padding:24px; display:flex; flex-direction:column; transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
     .card:hover{transform:translateY(-4px); box-shadow:var(--shadow); border-color:var(--accent)}
     .card-head{display:flex; gap:16px; align-items:center; margin-bottom:16px}
@@ -397,7 +399,7 @@
     @media (max-width:640px){
       .topics-grid{grid-template-columns:1fr}
       .topics-grid .topic{border-right:0}
-      .people{grid-template-columns:1fr}
+      .people, .people.panelists{grid-template-columns:1fr}
       .stat-row{grid-template-columns:1fr 1fr}
       .tl-item{grid-template-columns:1fr; gap:4px}
       .sched-row{grid-template-columns:104px 1fr; gap:12px}
@@ -705,11 +707,49 @@
 
     <hr class="rule" />
 
+    <!-- ===================== PANELISTS ===================== -->
+    <section id="panelists" class="pad-y">
+      <div class="wrap">
+        <div data-reveal>
+          <p class="eyebrow"><span class="idx">07</span> Panelists</p>
+          <h2 class="h">Meet the <span class="it">panelists</span>.</h2>
+        </div>
+        <div class="people panelists" data-reveal style="margin-top:38px">
+          <article class="card">
+            <div class="card-head">
+              <div class="avatar g2"><span class="mono-initials">MU</span><img src="assets/people/uehara.jpg" alt="Portrait of Masatoshi Uehara" loading="lazy" onerror="this.remove()"></div>
+              <div class="card-id"><div class="name"><a href="https://www.masatoshiuehara.com/" target="_blank" rel="noopener">Masatoshi Uehara</a></div><div class="aff">OpenAI</div></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <div class="avatar g3"><span class="mono-initials">JS</span><img src="assets/people/shi.jpg" alt="Portrait of Jiaxin Shi" loading="lazy" onerror="this.remove()"></div>
+              <div class="card-id"><div class="name"><a href="https://jiaxins.io/" target="_blank" rel="noopener">Jiaxin Shi</a></div><div class="aff">Meta</div></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <div class="avatar g1"><span class="mono-initials">AL</span><img src="assets/people/amy-lu.jpg" alt="Portrait of Amy Lu" loading="lazy" onerror="this.remove()"></div>
+              <div class="card-id"><div class="name"><a href="https://amyx.lu/" target="_blank" rel="noopener">Amy Lu</a></div></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <div class="avatar g2"><span class="mono-initials">CD</span><img src="assets/people/domingo-enrich.jpg" alt="Portrait of Carles Domingo-Enrich" loading="lazy" onerror="this.remove()"></div>
+              <div class="card-id"><div class="name"><a href="https://cdenrich.github.io/" target="_blank" rel="noopener">Carles Domingo-Enrich</a></div><div class="aff">Microsoft Research</div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
     <!-- ===================== ORGANIZERS ===================== -->
     <section id="organizers" class="pad-y">
       <div class="wrap">
         <div data-reveal>
-          <p class="eyebrow"><span class="idx">07</span> Organizers</p>
+          <p class="eyebrow"><span class="idx">08</span> Organizers</p>
           <h2 class="h">Brought to you by <span class="it">the organizing team</span>.</h2>
           <p class="lead" style="margin-top:22px">General enquiries: <a class="mail-inline" href="mailto:bento-neurips@googlegroups.com">bento-neurips@googlegroups.com</a></p>
         </div>
@@ -785,7 +825,7 @@
     <section id="funding" class="dark pad-y">
       <div class="wrap">
         <div data-reveal style="max-width:60ch; margin:0 auto; text-align:center">
-          <p class="eyebrow" style="justify-content:center"><span class="idx">08</span> Sponsors &amp; Support</p>
+          <p class="eyebrow" style="justify-content:center"><span class="idx">09</span> Sponsors &amp; Support</p>
           <h2 class="h" style="margin:0 auto">Support that <span class="it">widens the door</span>.</h2>
           <p style="margin-top:20px">Sponsorship helps us <!-- fund travel grants and -->broaden participation for students and early-career researchers. We gratefully acknowledge the organizations supporting this workshop.</p>
         </div>
@@ -841,6 +881,7 @@
           <h4>People</h4>
           <ul>
             <li><a href="#speakers">Speakers</a></li>
+            <li><a href="#panelists">Panelists</a></li>
             <li><a href="#organizers">Organizers</a></li>
             <li><a href="#funding">Sponsors</a></li>
           </ul>

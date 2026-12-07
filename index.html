@@ -308,7 +308,6 @@
     /* ===================== People cards ===================== */
     .people{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:8px}
     .people.panelists{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .panelists .card-head{margin-bottom:0}
     .card{border:1px solid var(--line); border-radius:var(--r); background:#fff; padding:24px; display:flex; flex-direction:column; transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
     .card:hover{transform:translateY(-4px); box-shadow:var(--shadow); border-color:var(--accent)}
     .card-head{display:flex; gap:16px; align-items:center; margin-bottom:16px}
@@ -720,24 +719,32 @@
               <div class="avatar g2"><span class="mono-initials">MU</span><img src="assets/people/uehara.jpg" alt="Portrait of Masatoshi Uehara" loading="lazy" onerror="this.remove()"></div>
               <div class="card-id"><div class="name"><a href="https://www.masatoshiuehara.com/" target="_blank" rel="noopener">Masatoshi Uehara</a></div><div class="aff">OpenAI</div></div>
             </div>
+            <div class="card-divider"></div>
+            <p class="bio">Member of the technical staff at OpenAI, working on next-generation language models for scientific discovery. His research spans reinforcement learning, test-time steering, and post-training of diffusion and discrete generative models, with applications to protein and drug design.</p>
           </article>
           <article class="card">
             <div class="card-head">
               <div class="avatar g3"><span class="mono-initials">JS</span><img src="assets/people/shi.jpg" alt="Portrait of Jiaxin Shi" loading="lazy" onerror="this.remove()"></div>
               <div class="card-id"><div class="name"><a href="https://jiaxins.io/" target="_blank" rel="noopener">Jiaxin Shi</a></div><div class="aff">Meta</div></div>
             </div>
+            <div class="card-divider"></div>
+            <p class="bio">Research scientist at Meta Superintelligence Labs, previously at Google DeepMind. He works on generative modeling and probabilistic inference — masked diffusion, gradient estimation, and sampling — and on sequence models that encode long-range dependencies efficiently.</p>
           </article>
           <article class="card">
             <div class="card-head">
-              <div class="avatar g1"><span class="mono-initials">AL</span><img src="assets/people/amy-lu.jpg" alt="Portrait of Amy Lu" loading="lazy" onerror="this.remove()"></div>
-              <div class="card-id"><div class="name"><a href="https://amyx.lu/" target="_blank" rel="noopener">Amy Lu</a></div></div>
+              <div class="avatar g1"><span class="mono-initials">PM</span><img src="assets/people/molchanov.png" alt="Portrait of Pavlo Molchanov" loading="lazy" onerror="this.remove()"></div>
+              <div class="card-id"><div class="name"><a href="https://pmolchanov.com/" target="_blank" rel="noopener">Pavlo Molchanov</a></div><div class="aff">NVIDIA</div></div>
             </div>
+            <div class="card-divider"></div>
+            <p class="bio">Research Director at NVIDIA Research, where he leads a team focused on deep learning efficiency. His work explores model compression, new architectures, and adaptive inference for large language and multimodal models, including the design and compression of NVIDIA Nemotron models.</p>
           </article>
           <article class="card">
             <div class="card-head">
               <div class="avatar g2"><span class="mono-initials">CD</span><img src="assets/people/domingo-enrich.jpg" alt="Portrait of Carles Domingo-Enrich" loading="lazy" onerror="this.remove()"></div>
-              <div class="card-id"><div class="name"><a href="https://cdenrich.github.io/" target="_blank" rel="noopener">Carles Domingo-Enrich</a></div><div class="aff">Microsoft Research</div></div>
+              <div class="card-id"><div class="name"><a href="https://cdenrich.github.io/" target="_blank" rel="noopener">Carles Domingo-Enrich</a></div><div class="aff">Microsoft</div></div>
             </div>
+            <div class="card-divider"></div>
+            <p class="bio">Senior Researcher at Microsoft Research New England, working on diffusion models and normalizing flows at the intersection of machine learning, statistics, and optimization. He earned his PhD in Computer Science at NYU and previously spent two years as a visiting researcher at Meta FAIR.</p>
           </article>
         </div>
       </div>

@@ -307,7 +307,7 @@
 
     /* ===================== People cards ===================== */
     .people{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:8px}
-    .people.panelists{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .people.panelists{grid-template-columns:repeat(3,minmax(0,1fr))}
     .card{border:1px solid var(--line); border-radius:var(--r); background:#fff; padding:24px; display:flex; flex-direction:column; transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
     .card:hover{transform:translateY(-4px); box-shadow:var(--shadow); border-color:var(--accent)}
     .card-head{display:flex; gap:16px; align-items:center; margin-bottom:16px}
@@ -350,6 +350,9 @@
     .sponsor:hover{transform:translateY(-3px); box-shadow:0 14px 34px rgba(0,0,0,.32)}
     .sponsor:focus-visible{outline:2px solid var(--accent-lt); outline-offset:3px}
     .sponsor img{display:block; width:auto; height:auto; max-width:100%; max-height:56px}
+    .sponsor--award{flex-direction:column; gap:8px; padding:16px 30px}
+    .sponsor--award img{max-height:72px}
+    .sponsor-label{font-family:var(--ff-mono); font-size:10px; line-height:16px; letter-spacing:.1em; text-transform:uppercase; color:#535b78}
     .sponsor-note{
       font-family:var(--ff-mono); font-size:12px; letter-spacing:.05em;
       color:#8890b0; text-align:center; margin-top:34px;
@@ -724,14 +727,6 @@
           </article>
           <article class="card">
             <div class="card-head">
-              <div class="avatar g3"><span class="mono-initials">JS</span><img src="assets/people/shi.jpg" alt="Portrait of Jiaxin Shi" loading="lazy" onerror="this.remove()"></div>
-              <div class="card-id"><div class="name"><a href="https://jiaxins.io/" target="_blank" rel="noopener">Jiaxin Shi</a></div><div class="aff">Meta</div></div>
-            </div>
-            <div class="card-divider"></div>
-            <p class="bio">Research scientist at Meta Superintelligence Labs, previously at Google DeepMind. He works on generative modeling and probabilistic inference — masked diffusion, gradient estimation, and sampling — and on sequence models that encode long-range dependencies efficiently.</p>
-          </article>
-          <article class="card">
-            <div class="card-head">
               <div class="avatar g1"><span class="mono-initials">PM</span><img src="assets/people/molchanov.png" alt="Portrait of Pavlo Molchanov" loading="lazy" onerror="this.remove()"></div>
               <div class="card-id"><div class="name"><a href="https://pmolchanov.com/" target="_blank" rel="noopener">Pavlo Molchanov</a></div><div class="aff">NVIDIA</div></div>
             </div>
@@ -845,6 +840,12 @@
           <li>
             <a class="sponsor" href="https://www.cerebras.ai/" target="_blank" rel="noopener">
               <img src="assets/sponsors/cerebras.svg" alt="Cerebras" width="108" height="48" loading="lazy" />
+            </a>
+          </li>
+          <li>
+            <a class="sponsor sponsor--award" href="https://academiaindustryx.github.io/" target="_blank" rel="noopener">
+              <img src="assets/sponsors/aix.png" alt="AIX — Academia-Industry X" width="1052" height="744" loading="lazy" />
+              <span class="sponsor-label">Award Sponsor</span>
             </a>
           </li>
         </ul>
